@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Aman Chipher</string>
+    <string name="admin_default_name">Aman Chipher</string>
+    <string name="accessibility_service_label">Aman Chipher Accessibility</string>
+    <string name="accessibility_service_description">Opt-in helper service controlled by Aman Chipher Admin to check active window context and perform quick global actions like Back, Home, or Recents on your command.</string>
+    <string name="notification_listener_label">Aman Chipher Notification Access</string>
+    <string name="channel_voice_name">Aman Chipher Voice Core</string>
+    <string name="channel_voice_desc">Keeps the Aman Chipher voice assistant service running when toggled on by Admin.</string>
+    <string name="channel_screen_name">Aman Chipher Screen Context</string>
+    <string name="channel_screen_desc">Active only while capturing a screen snapshot for Gemini analysis.</string>
+    <string name="nav_assistant">Assistant</string>
+    <string name="nav_activity">Activity</string>
+    <string name="nav_admin">Admin</string>
+    <string name="cd_core_orb">Aman Chipher AI Core Voice Button</string>
+    <string name="cd_admin_avatar">Aman Chipher Admin Emblem</string>
+    <string name="cd_admin_banner">Aman Chipher Command Console Banner</string>
+    <string name="cd_radar_empty">Activity Radar Empty State</string>
+    <string name="cd_attach_image">Attach photo or screenshot</string>
+    <string name="cd_send_command">Send command</string>
+    <string name="cd_mic_toggle">Toggle voice listening</string>
+    <string name="cd_stop_speaking">Stop speaking</string>
+    <string name="cd_speak_reply">Speak reply aloud</string>
+    <string name="cd_copy_reply">Copy reply</string>
+    <string name="cd_retry">Retry</string>
+    <string name="cd_clear_image">Remove attached image</string>
+    <string name="cd_clear_chat">Clear conversation</string>
+    <string name="cd_lock_admin">Lock or unlock Admin settings</string>
+</resources>

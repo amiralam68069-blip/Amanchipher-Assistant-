@@ -1,0 +1,6 @@
+{
+  "name": "Aman Chipher",
+  "description": "Personal AI voice and system assistant with full admin control, live permissions manager, notifications & call log, screen context analysis, and Firebase AI Logic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
